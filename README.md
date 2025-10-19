@@ -10,7 +10,7 @@ This project demonstrates the [OpenAI Agents Framework](https://github.com/opena
 - Function calling (tools)
 - Structured outputs with Pydantic models
 - Multi-agent collaboration
-- Non-OpenAI LLM integration (Mistral via LiteLLM)
+- Non-OpenAI LLM integration (Mistral via LiteLLM) - using Mistral is optional
 
 ## Features
 
@@ -67,7 +67,7 @@ cp .env.sample .env
 Edit `.env` and add your API keys:
 - `OPENAI_API_KEY` - From [OpenAI](https://platform.openai.com/)
 - `TAVILY_API_KEY` - From [Tavily](https://tavily.com/)
-- `MISTRAL_API_KEY` - From [Mistral AI](https://mistral.ai/)
+- `MISTRAL_API_KEY` - From [Mistral AI](https://mistral.ai/) - using Mistral is optional
 
 3. **Install dependencies with uv**
 ```bash
